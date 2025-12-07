@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0 150px;
+    background-color: #221004;
+    border-radius: 10px;
+}
+.navbar1 div{
+    color: white;
+}
+.navbar1 a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+.navbar2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0 150px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 100px;
+    gap: 80px;
+}
